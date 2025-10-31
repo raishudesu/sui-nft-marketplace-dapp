@@ -8,7 +8,6 @@ import {
   Heading,
   Text,
   Card,
-  Avatar,
   Button,
   TextField,
   Callout,

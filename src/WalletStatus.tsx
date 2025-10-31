@@ -6,7 +6,7 @@ export function WalletStatus() {
   const account = useCurrentAccount();
   const { data: balance, isPending } = useSuiClientQuery(
     "getBalance",
-    { owner: account?.address },
+    { owner: account?.address || "" },
     { enabled: !!account },
   );
 
